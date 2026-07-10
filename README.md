@@ -6,13 +6,13 @@
 
 🎓 **BSc (Hons) in Software Engineering** (First Class Honours), University of Colombo.
 
-I'm passionate about bridging software engineering and AI research to build scalable, trustworthy machine learning systems that address real-world challenges.
+Passionate about bridging software engineering and AI research to build scalable, trustworthy machine learning systems that address real-world challenges.
 
 ---
 
 ## 🔬 Interests
 
-Software Engineering · Machine Learning · Computer Vision · Federated Learning · Edge AI · Human-Centred AI · Data-Centric AI · AI for Sustainable Development
+Software Engineering · AI for Sustainable Development · Computer Vision · Federated Learning · Edge AI · Human-Centred AI · Data-Centric AI 
 
 ## 📄 Publications
 
@@ -42,8 +42,8 @@ Software Engineering · Machine Learning · Computer Vision · Federated Learnin
 - **Visiting Lecturer, ICBT Campus** (2023)  
   Software Engineering Modules
 
-- **Senior Software Engineer, WSO2** (2022–present)  
-  Building API management and integration platforms with experience in enterprise-scale distributed systems and cloud-native technologies
+- **Senior Software Engineer** (2022–present)  
+  Building API management and integration platforms with experience in enterprise-scale distributed systems and SaaS-based solutions
 
 ---
 
