@@ -40,7 +40,7 @@ Software Engineering · Machine Learning · Computer Vision · Federated Learnin
   Applied machine learning and computer vision research for agricultural applications
 
 - **Visiting Lecturer, ICBT Campus** (2023)  
-  Teaching Software Engineering
+  Software Engineering Modules
 
 - **Senior Software Engineer, WSO2** (2022–present)  
   Building API management and integration platforms with experience in enterprise-scale distributed systems and cloud-native technologies
