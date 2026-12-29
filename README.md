@@ -21,8 +21,8 @@ Software Engineering · AI for Sustainable Development · Computer Vision · Fed
   [DOI: 10.1109/IECON51785.2023.10312483](https://doi.org/10.1109/IECON51785.2023.10312483)
 
 - **A Smartphone-Assisted UAV Inspection System for LCC-Based Nitrogen Assessment in Paddy Fields**
-  *International Journal of Advanced Computer Science and Applications (IJACSA)*
-  Accepted for Publication, **December 2026**
+  <br>*International Journal of Advanced Computer Science and Applications (IJACSA)*
+  <br>Accepted for Publication, December 2026
 
 ## 🧪 Background
 
