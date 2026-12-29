@@ -20,8 +20,9 @@ Software Engineering · AI for Sustainable Development · Computer Vision · Fed
   *IEEE IECON 2023*  
   [DOI: 10.1109/IECON51785.2023.10312483](https://doi.org/10.1109/IECON51785.2023.10312483)
 
-- **A Low-Cost Technology to Detect Nitrogen Demand in Paddy Cultivation Using Aerial Imagery**  
-  *Under Review*
+- **A Smartphone-Assisted UAV Inspection System for LCC-Based Nitrogen Assessment in Paddy Fields**
+  *International Journal of Advanced Computer Science and Applications (IJACSA)*
+  Accepted for Publication, **December 2026**
 
 ## 🧪 Background
 
