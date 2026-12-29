@@ -36,7 +36,7 @@ Software Engineering · AI for Sustainable Development · Computer Vision · Fed
   Software Engineering Modules
 
 - **Senior Software Engineer** (2022–present)  
-  Building API management and integration platforms
+  Building Agent and API management and integration platforms
 
 ---
 
