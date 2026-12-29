@@ -1,6 +1,6 @@
 # Hi, I'm Rusiri 👋
 
-💼 **Senior Software Engineer** designing and building enterprise-scale API management solutions at a leading open-source middleware company.
+💼 **Senior Software Engineer** designing and building enterprise-scale Agent and API management solutions at a leading open-source middleware company.
 
 🔬 **Machine Learning & Computer Vision Researcher** exploring applied AI systems, privacy-preserving machine learning, and edge computing.
 
